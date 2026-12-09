@@ -10,5 +10,5 @@ test_cases:
     ALLION_MAF_21: 2.57
   response: '7E80461100101'
 - expected_values:
-    ALLION_MAF_21: 17.82
-  response: 7E804611006F6
+    ALLION_MAF_21: 17.45
+  response: 7E804611006D1
