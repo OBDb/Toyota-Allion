@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     CLR_TIME: 28667
   response: 7E804414E6FFB
+- expected_values:
+    CLR_TIME: 28794
+  response: 7E804414E707A
