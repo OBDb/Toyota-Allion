@@ -7,8 +7,8 @@ test_cases:
     ALLION_VALVEMATIC_CURRENT: 72.67578
   response: 7E80461311D12
 - expected_values:
-    ALLION_VALVEMATIC_CURRENT: 79.54102
-  response: 7E80461311FD1
-- expected_values:
     ALLION_VALVEMATIC_CURRENT: 79.9707
   response: 7E80461311FFD
+- expected_values:
+    ALLION_VALVEMATIC_CURRENT: 80.76172
+  response: 7E8046131204E
